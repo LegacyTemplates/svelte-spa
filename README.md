@@ -8,7 +8,7 @@
 
     $ dotnet tool install -g x
 
-    $ x new svelte-spa ProjectName
+    $ x new LegacyTemplates/svelte-spa ProjectName
 
 Alternatively write new project files directly into an empty repository, using the Directory Name as the ProjectName:
 
